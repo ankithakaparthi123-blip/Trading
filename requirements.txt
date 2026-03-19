@@ -1,0 +1,7 @@
+# ── Runtime ─────────────────────────────────────────────────────────────────
+# Zero external dependencies — uses Python 3.8+ standard library only.
+# (urllib, hmac, hashlib, argparse, logging, dataclasses, unittest)
+
+# ── Development / testing (optional) ────────────────────────────────────────
+pytest>=7.0          # optional: run tests with `pytest tests/ -v`
+pytest-cov>=4.0      # optional: coverage report

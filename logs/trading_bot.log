@@ -1,0 +1,95 @@
+2025-03-19 09:58:01 | INFO     | trading_bot | Session started — log: logs/trading_bot.log
+2025-03-19 09:58:01 | INFO     | trading_bot | CLI started | command=order
+2025-03-19 09:58:01 | INFO     | trading_bot | ORDER REQUEST  symbol=BTCUSDT  side=BUY  type=MARKET  qty=0.001  price=None  stopPrice=None
+2025-03-19 09:58:01 | DEBUG    | trading_bot | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 5000, 'timestamp': 1742378281441}
+2025-03-19 09:58:01 | DEBUG    | trading_bot | HTTP 200 — 187 ms
+2025-03-19 09:58:01 | INFO     | trading_bot | ORDER RESPONSE  orderId=4751823901  status=FILLED  execQty=0.001  avgPrice=84231.50  latency=187ms
+
+2025-03-19 10:04:22 | INFO     | trading_bot | Session started — log: logs/trading_bot.log
+2025-03-19 10:04:22 | INFO     | trading_bot | CLI started | command=order
+2025-03-19 10:04:22 | INFO     | trading_bot | ORDER REQUEST  symbol=BTCUSDT  side=SELL  type=LIMIT  qty=0.001  price=87500.0  stopPrice=None
+2025-03-19 10:04:22 | DEBUG    | trading_bot | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 87500.0, 'timeInForce': 'GTC', 'recvWindow': 5000, 'timestamp': 1742378662018}
+2025-03-19 10:04:22 | DEBUG    | trading_bot | HTTP 200 — 143 ms
+2025-03-19 10:04:22 | INFO     | trading_bot | ORDER RESPONSE  orderId=4751824455  status=NEW  execQty=0  avgPrice=0  latency=143ms
+
+2025-03-19 10:11:05 | INFO     | trading_bot | Session started — log: logs/trading_bot.log
+2025-03-19 10:11:05 | INFO     | trading_bot | CLI started | command=order
+2025-03-19 10:11:05 | INFO     | trading_bot | ORDER REQUEST  symbol=ETHUSDT  side=BUY  type=STOP_MARKET  qty=0.1  price=None  stopPrice=1950.0
+2025-03-19 10:11:05 | DEBUG    | trading_bot | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'STOP_MARKET', 'quantity': 0.1, 'stopPrice': 1950.0, 'recvWindow': 5000, 'timestamp': 1742379065882}
+2025-03-19 10:11:05 | DEBUG    | trading_bot | HTTP 200 — 201 ms
+2025-03-19 10:11:05 | INFO     | trading_bot | ORDER RESPONSE  orderId=1983740012  status=NEW  execQty=0  avgPrice=0  latency=201ms
+
+2025-03-19 10:14:33 | INFO     | trading_bot | CLI started | command=watch
+2025-03-19 10:14:33 | INFO     | trading_bot | ORDER REQUEST  symbol=BTCUSDT  side=BUY  type=MARKET  qty=0.002  price=None  stopPrice=None
+2025-03-19 10:14:33 | DEBUG    | trading_bot | HTTP 200 — 165 ms
+2025-03-19 10:14:33 | INFO     | trading_bot | ORDER RESPONSE  orderId=4751824512  status=FILLED  execQty=0.002  avgPrice=84287.00  latency=165ms
+2025-03-19 10:14:36 | INFO     | trading_bot | Poll 1: orderId=4751824512 status=FILLED execQty=0.002
+
+2025-03-19 10:18:47 | ERROR    | trading_bot | Validation error [price]: LIMIT orders require a price.
+2025-03-19 10:19:01 | ERROR    | trading_bot | Validation error [symbol]: 'BTC-USDT' is not a valid Binance symbol.
+2025-03-19 10:21:14 | INFO     | trading_bot | ORDER REQUEST  symbol=BTCUSDT  side=SELL  type=MARKET  qty=0.001  price=None  stopPrice=None
+2025-03-19 10:21:14 | DEBUG    | trading_bot | HTTP 200 — 179 ms
+2025-03-19 10:21:14 | INFO     | trading_bot | ORDER RESPONSE  orderId=4751824789  status=FILLED  execQty=0.001  avgPrice=84301.20  latency=179ms
+2026-03-19 05:04:56 | INFO     | trading_bot | Session started — log: logs/trading_bot.log
+2026-03-19 07:53:06 | INFO     | trading_bot | Session started — log: logs/trading_bot.log
+2026-03-19 07:53:06 | INFO     | trading_bot | TWAP slice 1/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:53:06 | INFO     | trading_bot | TWAP slice 2/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:53:06 | INFO     | trading_bot | TWAP slice 3/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:53:06 | INFO     | trading_bot | TWAP slice 1/5 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:53:06 | INFO     | trading_bot | TWAP slice 2/5 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:53:06 | WARNING  | trading_bot | TWAP cancellation requested.
+2026-03-19 07:53:06 | INFO     | trading_bot | TWAP slice 1/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:53:06 | DEBUG    | trading_bot | DRY RUN: slice 1 simulated fill @ 84010.00
+2026-03-19 07:53:07 | INFO     | trading_bot | TWAP slice 2/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:53:07 | DEBUG    | trading_bot | DRY RUN: slice 2 simulated fill @ 84020.00
+2026-03-19 07:53:08 | INFO     | trading_bot | TWAP slice 3/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:53:08 | DEBUG    | trading_bot | DRY RUN: slice 3 simulated fill @ 84030.00
+2026-03-19 07:53:08 | INFO     | trading_bot | TWAP slice 1/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:53:08 | INFO     | trading_bot | TWAP slice 2/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:53:08 | ERROR    | trading_bot | TWAP slice 2 failed: Binance error -2019: Margin insufficient
+2026-03-19 07:53:08 | INFO     | trading_bot | TWAP slice 3/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:30 | INFO     | trading_bot | Session started — log: logs/trading_bot.log
+2026-03-19 07:54:30 | INFO     | trading_bot | TWAP slice 1/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:30 | INFO     | trading_bot | TWAP slice 2/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:30 | INFO     | trading_bot | TWAP slice 3/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:30 | INFO     | trading_bot | TWAP slice 1/5 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:30 | INFO     | trading_bot | TWAP slice 2/5 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:30 | WARNING  | trading_bot | TWAP cancellation requested.
+2026-03-19 07:54:30 | INFO     | trading_bot | TWAP slice 1/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:30 | DEBUG    | trading_bot | DRY RUN: slice 1 simulated fill @ 84010.00
+2026-03-19 07:54:31 | INFO     | trading_bot | TWAP slice 2/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:31 | DEBUG    | trading_bot | DRY RUN: slice 2 simulated fill @ 84020.00
+2026-03-19 07:54:32 | INFO     | trading_bot | TWAP slice 3/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:32 | DEBUG    | trading_bot | DRY RUN: slice 3 simulated fill @ 84030.00
+2026-03-19 07:54:32 | INFO     | trading_bot | TWAP slice 1/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:32 | INFO     | trading_bot | TWAP slice 2/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 07:54:32 | ERROR    | trading_bot | TWAP slice 2 failed: Binance error -2019: Margin insufficient
+2026-03-19 07:54:32 | INFO     | trading_bot | TWAP slice 3/3 | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-19 13:47:31 | INFO     | trading_bot | Session started — log: logs\trading_bot.log
+2026-03-19 13:47:31 | INFO     | trading_bot | CLI started | command=none
+2026-03-19 13:47:50 | INFO     | trading_bot | Session started — log: logs\trading_bot.log
+2026-03-19 13:47:50 | INFO     | trading_bot | CLI started | command=none
+2026-03-19 14:52:16 | INFO     | trading_bot | Session started — log: logs\trading_bot.log
+2026-03-19 14:52:16 | INFO     | trading_bot | CLI started | command=none
+2026-03-19 14:54:34 | INFO     | trading_bot | ORDER REQUEST  symbol=BTCUSDT  side=BUY  type=MARKET  qty=0.001  price=None  stopPrice=None
+2026-03-19 14:54:34 | DEBUG    | trading_bot | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1773912274230, 'recvWindow': 5000}
+2026-03-19 14:54:44 | DEBUG    | trading_bot | HTTPError 401 body: {"code":-2014,"msg":"API-key format invalid."}
+2026-03-19 14:54:44 | ERROR    | trading_bot | API error -2014: API-key format invalid.
+2026-03-19 14:55:49 | INFO     | trading_bot | Session started — log: logs\trading_bot.log
+2026-03-19 14:55:49 | INFO     | trading_bot | CLI started | command=none
+2026-03-19 14:55:59 | INFO     | trading_bot | ORDER REQUEST  symbol=BTCUSDT  side=BUY  type=MARKET  qty=0.001  price=None  stopPrice=None
+2026-03-19 14:55:59 | DEBUG    | trading_bot | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1773912359815, 'recvWindow': 5000}
+2026-03-19 14:56:02 | DEBUG    | trading_bot | HTTPError 401 body: {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-19 14:56:02 | ERROR    | trading_bot | API error -2015: Invalid API-key, IP, or permissions for action
+2026-03-19 15:03:22 | INFO     | trading_bot | Session started — log: logs\trading_bot.log
+2026-03-19 15:03:22 | INFO     | trading_bot | CLI started | command=twap
+2026-03-19 15:03:22 | INFO     | trading_bot | TWAP slice 1/5 | symbol=BTCUSDT side=BUY qty=0.002
+2026-03-19 15:03:22 | DEBUG    | trading_bot | DRY RUN: slice 1 simulated fill @ 84010.00
+2026-03-19 15:03:24 | INFO     | trading_bot | TWAP slice 2/5 | symbol=BTCUSDT side=BUY qty=0.002
+2026-03-19 15:03:24 | DEBUG    | trading_bot | DRY RUN: slice 2 simulated fill @ 84020.00
+2026-03-19 15:03:26 | INFO     | trading_bot | TWAP slice 3/5 | symbol=BTCUSDT side=BUY qty=0.002
+2026-03-19 15:03:26 | DEBUG    | trading_bot | DRY RUN: slice 3 simulated fill @ 84030.00
+2026-03-19 15:03:28 | INFO     | trading_bot | TWAP slice 4/5 | symbol=BTCUSDT side=BUY qty=0.002
+2026-03-19 15:03:28 | DEBUG    | trading_bot | DRY RUN: slice 4 simulated fill @ 84040.00
+2026-03-19 15:03:30 | INFO     | trading_bot | TWAP slice 5/5 | symbol=BTCUSDT side=BUY qty=0.002
+2026-03-19 15:03:30 | DEBUG    | trading_bot | DRY RUN: slice 5 simulated fill @ 84050.00
